@@ -22,7 +22,6 @@ Mi puoi trovare anche qui:
 ### Dove ricevo
 
 - #### Studio privato | *Via del Carroccio 6B, Bergamo*
-- #### Methodo Medical Center | *Via San Giorgio 6N, Bergamo*
 
 ---
 
