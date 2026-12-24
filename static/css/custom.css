@@ -183,18 +183,20 @@ html[data-theme="dark"] .profile-description code {
     text-align: justify;
 }
 
-/* Mobile blog post layout: keep title and date on same line */
+/* On mobile, wrap long titles while keeping dates on the first line. */
 @media (max-width: 768px) {
     .post-item {
         display: flex !important;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
         align-items: baseline;
         gap: 0.5rem;
+        padding-bottom: 0.5rem;
     }
 
     .post-title {
         display: inline !important;
         margin-bottom: 0 !important;
+        overflow-wrap: anywhere;
     }
 
     .post-date {
@@ -203,7 +205,8 @@ html[data-theme="dark"] .profile-description code {
         margin-bottom: 0 !important;
     }
 
-    .dot-leader {
+    .dot-leader,
+    .post-list .post-item::after {
         display: none !important;
     }
 }
